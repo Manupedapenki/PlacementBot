@@ -22,7 +22,6 @@ MVGR PlaceBot is a Hybrid RAG chatbot built specifically for the MVGR College of
 - UI: Streamlit
 <img width="1891" height="889" alt="Screenshot 2026-03-22 150937" src="https://github.com/user-attachments/assets/689aeadf-37b1-4d38-a2c4-ccb66b11bb5d" />
 <img width="1884" height="861" alt="Screenshot 2026-03-22 150955" src="https://github.com/user-attachments/assets/e3ef94f3-edeb-4d54-a740-6f26d591bf08" />
-<img width="1891" height="889" alt="Screenshot 2026-03-22 150937" src="https://github.com/user-attachments/assets/ee37fdd5-5bda-45b6-9ed0-0e61b5711ace" />
 
 ## Setup Instructions
 ### 1. Install dependencies
