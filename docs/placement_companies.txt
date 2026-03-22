@@ -1,0 +1,14 @@
+IT SERVICES
+Companies in this tier usually hire in large numbers across multiple branches.
+- Companies: TCS Rs 3.36 LPA, Infosys Rs 3.6 LPA, Wipro Rs 3.5 LPA, Cognizant Rs 4.0 LPA, Hexaware Rs 4.5 LPA, Mphasis Rs 4.0 LPA, Cerevyn Solutions Rs 4.0-5.0 LPA.
+- Eligible Branches: CSE, IT, ECE, EEE (core branches sometimes allowed depending on the role).
+
+PRODUCT COMPANIES
+These companies focus deeply on technical skills, DSA, and problem-solving abilities.
+- Companies: Amazon Rs 12-18 LPA, Microsoft Rs 20+ LPA.
+- Eligible Branches: Strictly CSE and IT only.
+
+CORE ENGINEERING
+For non-IT branches, MVGR invites core manufacturing, civil, and electrical companies.
+- Companies: L&T, Hyundai, Tata Steel, Coromandel, Medha Servo Drives.
+- Eligible Branches: MECH, CIVIL, EEE, ECE.

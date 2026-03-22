@@ -1,0 +1,30 @@
+COMPLETE INTERVIEW PREPARATION GUIDE
+FOR MVGR STUDENTS
+=====================================
+
+1. TECHNICAL PREPARATION FOR IT ROLES
+To clear technical interviews at top software companies, mastery over the following domains is non-negotiable:
+- Data Structures & Algorithms (DSA): Arrays, Strings, Linked Lists, Trees, Graphs, Sorting, and Dynamic Programming. Practice solving medium-level LeetCode problems within 30 minutes.
+- Object-Oriented Programming (OOP): Inheritance, Polymorphism, Abstraction, Encapsulation. Be ready to write class structures in Java, C++, or Python.
+- Database Management Systems (DBMS): Normalization (1NF to BCNF), ACID properties, SQL Queries (Joins, Subqueries, Group By), Indexing.
+- Core Subjects: Operating Systems (Processes, Threads, Deadlocks, Paging) and Computer Networks (OSI Model, TCP/IP, Routing).
+
+2. HR INTERVIEW STRATEGY
+The HR round tests your communication, attitude, and cultural fit.
+- "Tell me about yourself": Give a 2-minute pitch covering your education, relevant projects, technical skills, and hobbies. Keep it professional.
+- Strengths and Weaknesses: Be honest. Back up strengths with examples. For weaknesses, always explain the steps you are taking to overcome them.
+- "Why our company?": Do your research on the company before the interview. Mention their recent products, technologies they use, or their company values.
+
+3. RESUME BUILDING SECRETS (Freshers)
+- Length: Keep it strictly to ONE page.
+- Layout: Use a clean, ATS-friendly format (no multi-column creative templates).
+- Projects: Use the STAR method (Situation, Task, Action, Result). Mention the tech stack used clearly (e.g., "Built a React API using Node.js...").
+- Links: Include clickable links to your GitHub profile and LinkedIn. Ensure your GitHub has green commits for recent projects.
+
+4. INTERVIEW DAY CHECKLIST
+Always carry the following in a neat folder:
+- 3 physical copies of your updated resume.
+- 4 passport-size recent photographs.
+- Original and photocopies of 10th, 12th, and B.Tech semester mark sheets.
+- College ID card and a Govt ID (Aadhaar/PAN).
+- Dress Code: Formal light-colored shirt, dark trousers, polished formal shoes, and a tie (for boys). Well-groomed hair.

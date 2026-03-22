@@ -1,0 +1,29 @@
+CAMPUS PLACEMENT PROCESS & TIMELINE
+=====================================
+
+Understanding the step-by-step flow of a typical campus drive at MVGR helps you prepare better and avoid missing crucial deadlines.
+
+1. DRIVE ANNOUNCEMENT & REGISTRATION
+- Process: The T&P cell releases an official notification with the company name, profile, package, eligibility criteria, and last date to register.
+- Action Required: Eligible students must fill out the Google Form or apply via the college portal before the deadline. NO late registrations are accepted under any circumstances.
+
+2. PRE-PLACEMENT TALK (PPT)
+- Process: Senior HRs or technical leads from the company present their vision, role expectations, and benefits.
+- Action Required: Attendance is strictly mandatory. Companies often share hints about the exam pattern during the PPT.
+
+3. ONLINE APTITUDE AND CODING TEST
+- Process: Usually hosted on platforms like HackerRank, AMCAT, CoCubes, or TCS iON.
+- Format: 
+  > Quantitative, Logical Reasoning, and Verbal Ability (60 mins).
+  > 2-3 Coding questions ranging from Array manipulation to medium-level DP (60-90 mins).
+
+4. TECHNICAL INTERVIEW(S)
+- Process: Candidates who clear the online test are scheduled for technical rounds. Some product companies have up to 3 technical rounds.
+- Focus: Deep dive into your projects, live coding on a whiteboard or shared screen, and core CS fundamentals (OS, DBMS, OOP).
+
+5. HR INTERVIEW
+- Process: The final fitment round assessing communication, willingness to relocate to base locations (e.g., Bangalore, Hyderabad, Pune), and service agreement (bond) acceptance.
+
+6. OFFER ROLLOUT
+- Process: The final list of selected students is shared with the T&P Cell within 2 to 7 days.
+- Action Required: Selected students receive their formal Offer Letters or Letter of Intent (LOI) via email. They must acknowledge and accept within the stipulated timeframe.
