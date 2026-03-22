@@ -1,4 +1,4 @@
-# MVGR PlaceBot — AI Placement Assistant
+# PlacemntBot — AI Placement Assistant
 A Hybrid RAG chatbot designed for the MVGR College of Engineering placement cell.
 
 ## What it does
